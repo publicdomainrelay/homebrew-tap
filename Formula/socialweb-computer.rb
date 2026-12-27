@@ -1,16 +1,16 @@
 class SocialwebComputer < Formula
   desc "Request and provide VMs on an atproto compute market"
   homepage "https://socialweb.computer/"
-  url "https://socialweb-computer-bucket.chadig.com/downloads/b316e7ad0c679186a799a28a905a3f4546c73ae588a5de70b46803459becf90d/socialweb-computer-darwin-arm64"
-  version "0.0.17"
-  sha256 "b316e7ad0c679186a799a28a905a3f4546c73ae588a5de70b46803459becf90d"
+  url "https://socialweb-computer-bucket.chadig.com/downloads/e904969c991c6a39958722be43a297531eb3099b497118c5ac3b5167ceab7687/socialweb-computer-darwin-arm64"
+  version "0.0.18"
+  sha256 "e904969c991c6a39958722be43a297531eb3099b497118c5ac3b5167ceab7687"
   license "Unlicense"
 
   bottle do
-    root_url "https://socialweb-computer-bucket.chadig.com/homebrew/v0.0.17/711d7110f0db"
-    sha256 cellar: :any_skip_relocation, arm64_monterey: "5da515ac6b77f58f65e0583dff82c7211434f40fd66ea7326fd6ad504cdb845e"
-    sha256 cellar: :any_skip_relocation, arm64_linux:    "b0c0f86b62bfbe0f2fb4e3b2e8c8e91efd9c95ee13f6e2ab1a38d02ee56a32dc"
-    sha256 cellar: :any_skip_relocation, x86_64_linux:   "9b2cb009dbce3dabbf2f056455fd29114e0e0b686624aaf7d2ee39cba4c34aba"
+    root_url "https://socialweb-computer-bucket.chadig.com/homebrew/v0.0.18/a2c356135a3e"
+    sha256 cellar: :any_skip_relocation, arm64_monterey: "2acbfaa83d2380536e7413d41c58824c11c27848d72a434b93979c3c35e68952"
+    sha256 cellar: :any_skip_relocation, arm64_linux:    "1dd153a47398d0f63e03198fca03a40a928284d037607f576a7414399a6ffa07"
+    sha256 cellar: :any_skip_relocation, x86_64_linux:   "3762879a00c5e242d50367d33abcf141142dbb1ff752542e8fcdda28be4f1921"
   end
 
   on_macos do
@@ -19,12 +19,12 @@ class SocialwebComputer < Formula
 
   on_linux do
     on_arm do
-      url "https://socialweb-computer-bucket.chadig.com/downloads/02c7ac4c86ab42c8991db72338fa97b805f6a47f6d9aa7a97f34551e7956e387/socialweb-computer-linux-arm64"
-      sha256 "02c7ac4c86ab42c8991db72338fa97b805f6a47f6d9aa7a97f34551e7956e387"
+      url "https://socialweb-computer-bucket.chadig.com/downloads/79716fc4bffac6353d093be118c278458cb6513c33b6ef0f672c89721138cea7/socialweb-computer-linux-arm64"
+      sha256 "79716fc4bffac6353d093be118c278458cb6513c33b6ef0f672c89721138cea7"
     end
     on_intel do
-      url "https://socialweb-computer-bucket.chadig.com/downloads/a7149ad315fc879d1b11a9f7e7df09f0774387d41725c998fcc2d9db0f1ed794/socialweb-computer-linux-amd64"
-      sha256 "a7149ad315fc879d1b11a9f7e7df09f0774387d41725c998fcc2d9db0f1ed794"
+      url "https://socialweb-computer-bucket.chadig.com/downloads/57af626d06942712616fb82ece74668ef4c5dd6c5747246af05b9ca12f166d19/socialweb-computer-linux-amd64"
+      sha256 "57af626d06942712616fb82ece74668ef4c5dd6c5747246af05b9ca12f166d19"
     end
   end
 
