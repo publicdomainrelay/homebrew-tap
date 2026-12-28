@@ -9,5 +9,11 @@ brew uninstall socialweb-computer                         # uninstall; its state
 brew untap publicdomainrelay/tap                          # remove the tap too
 ```
 
+The Mac app, to rent out this Mac's CPU and memory (Apple Silicon, macOS 15 or later):
+
+```sh
+brew install --cask publicdomainrelay/tap/socialweb-computer-provider
+```
+
 CI writes `Formula/socialweb-computer.rb` after each stable release
 (`scripts/homebrew-publish.sh` of the socialweb-computer-kcp repository): do not edit it here.
