@@ -1,6 +1,6 @@
 cask "socialweb-computer-provider" do
-  version "0.0.20"
-  sha256 "52e7c65ecb5b55e4f37052981fb66e74edd3cf9c5d95985b885e3924800f0ffe"
+  version "0.0.21"
+  sha256 "c600b6a57840bb36ce9ccc993f43c0117591f3a05afb8fbf6911e71c62df03b6"
 
   url "https://socialweb-computer-bucket.chadig.com/downloads/#{sha256}/socialweb-computer-provider-#{version}.dmg"
   name "socialweb.computer Provider"
